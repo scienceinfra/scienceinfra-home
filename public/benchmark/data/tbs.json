@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "in_progress": true,
   "domains": {
     "life-sciences": {
@@ -593,8 +593,8 @@
       "source": "scienceinfra",
       "snapshot": null,
       "local": true,
-      "accuracy": 67.1,
-      "tasks_passed": 57,
+      "accuracy": 69.4,
+      "tasks_passed": 59,
       "tasks_evaluated": 85,
       "tasks_total": 91,
       "per_subdomain": {
@@ -609,9 +609,9 @@
           "accuracy": 50.0
         },
         "medicine": {
-          "passed": 8,
+          "passed": 9,
           "evaluated": 9,
-          "accuracy": 88.9
+          "accuracy": 100.0
         },
         "neuroscience": {
           "passed": 4,
@@ -624,19 +624,19 @@
           "accuracy": 100.0
         },
         "materials-science": {
-          "passed": 3,
+          "passed": 4,
           "evaluated": 5,
-          "accuracy": 60.0
+          "accuracy": 80.0
         },
         "physics": {
-          "passed": 4,
+          "passed": 3,
           "evaluated": 6,
-          "accuracy": 66.7
+          "accuracy": 50.0
         },
         "chemistry": {
-          "passed": 1,
+          "passed": 2,
           "evaluated": 2,
-          "accuracy": 50.0
+          "accuracy": 100.0
         },
         "applied-mathematics": {
           "passed": 4,
@@ -705,96 +705,90 @@
           "passed": 16,
           "total": 16,
           "reward": 1.0,
-          "cost_usd": 0.0875,
-          "cost_usd_no_cache": 0.9731,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
+              "tag": "sc1",
               "pass": true,
               "passed": 16,
               "total": 16,
-              "cost_usd": 0.0875
+              "cost_usd": null
             },
             {
-              "tag": "b6",
-              "pass": false,
-              "passed": 11,
+              "tag": "sc2",
+              "pass": true,
+              "passed": 16,
               "total": 16,
-              "cost_usd": 0.1857
+              "cost_usd": null
             },
             {
-              "tag": "b7",
-              "pass": false,
-              "passed": 15,
+              "tag": "sc3",
+              "pass": true,
+              "passed": 16,
               "total": 16,
-              "cost_usd": 0.3221
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "animal-reid": {
           "status": "fail",
           "passed": 2,
           "total": 3,
           "reward": 0.0,
-          "cost_usd": 0.0912,
-          "cost_usd_no_cache": 1.8047,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
+              "tag": "sc1",
               "pass": false,
               "passed": 2,
               "total": 3,
-              "cost_usd": 0.0912
+              "cost_usd": null
             },
             {
-              "tag": "b6",
+              "tag": "sc2",
               "pass": false,
               "passed": 2,
               "total": 3,
-              "cost_usd": 0.2223
+              "cost_usd": null
             },
             {
-              "tag": "b7",
+              "tag": "sc3",
               "pass": false,
               "passed": 2,
               "total": 3,
-              "cost_usd": 0.3731
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "ankle": {
-          "status": "fail",
-          "passed": 4,
+          "status": "pass",
+          "passed": 5,
           "total": 5,
-          "reward": 0.0,
-          "cost_usd": 0.0768,
-          "cost_usd_no_cache": 1.1801,
-          "cache": "estimated",
+          "reward": 1.0,
           "trials": [
             {
-              "tag": "b4",
-              "pass": false,
-              "passed": 4,
+              "tag": "sc1",
+              "pass": true,
+              "passed": 5,
               "total": 5,
-              "cost_usd": 0.0768
+              "cost_usd": null
             },
             {
-              "tag": "b6",
+              "tag": "sc2",
               "pass": false,
               "passed": 4,
               "total": 5,
-              "cost_usd": 0.28
+              "cost_usd": null
             },
             {
-              "tag": "b7",
-              "pass": false,
-              "passed": 4,
+              "tag": "sc3",
+              "pass": true,
+              "passed": 5,
               "total": 5,
-              "cost_usd": 0.2588
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "betalactam": {
           "status": "pass",
@@ -865,64 +859,60 @@
           "passed": 4,
           "total": 4,
           "reward": 1.0,
-          "cost_usd": 0.0638,
-          "cost_usd_no_cache": 0.8303,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
+              "tag": "sc2",
               "pass": true,
               "passed": 4,
               "total": 4,
-              "cost_usd": 0.0638
+              "cost_usd": null
             },
             {
-              "tag": "b6",
-              "pass": false,
-              "passed": 2,
+              "tag": "sc3",
+              "pass": true,
+              "passed": 4,
               "total": 4,
-              "cost_usd": 0.1866
+              "cost_usd": null
             },
             {
-              "tag": "b7",
-              "pass": false,
-              "passed": 2,
+              "tag": "sp2",
+              "pass": true,
+              "passed": 4,
               "total": 4,
-              "cost_usd": 0.1802
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "dapi-he": {
           "status": "pass",
           "passed": 5,
           "total": 5,
           "reward": 1.0,
-          "cost_usd": 0.0681,
-          "cost_usd_no_cache": 0.908,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
+              "tag": "sc1",
               "pass": true,
               "passed": 5,
               "total": 5,
-              "cost_usd": 0.0681
+              "cost_usd": null
             },
             {
-              "tag": "b6",
+              "tag": "sc2",
               "pass": true,
               "passed": 5,
               "total": 5,
-              "cost_usd": 0.111
+              "cost_usd": null
             },
             {
-              "tag": "b7",
-              "pass": false,
-              "passed": 1,
+              "tag": "sc3",
+              "pass": true,
+              "passed": 5,
               "total": 5,
-              "cost_usd": 0.6794
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "diag-chipseq": {
           "status": "pass",
@@ -961,32 +951,30 @@
           "passed": 43,
           "total": 43,
           "reward": 1.0,
-          "cost_usd": 0.0694,
-          "cost_usd_no_cache": 0.9403,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
+              "tag": "sc2",
               "pass": true,
               "passed": 43,
               "total": 43,
-              "cost_usd": 0.0694
+              "cost_usd": null
             },
             {
-              "tag": "b6",
-              "pass": false,
-              "passed": 41,
-              "total": 43,
-              "cost_usd": 0.203
-            },
-            {
-              "tag": "b7",
+              "tag": "sc3",
               "pass": true,
               "passed": 43,
               "total": 43,
-              "cost_usd": 0.4186
+              "cost_usd": null
+            },
+            {
+              "tag": "sp2",
+              "pass": true,
+              "passed": 43,
+              "total": 43,
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "ehr": {
           "status": "pass",
@@ -1025,64 +1013,60 @@
           "passed": 7,
           "total": 7,
           "reward": 1.0,
-          "cost_usd": 0.1581,
-          "cost_usd_no_cache": 3.2501,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
+              "tag": "sc1",
               "pass": true,
               "passed": 7,
               "total": 7,
-              "cost_usd": 0.1581
+              "cost_usd": null
             },
             {
-              "tag": "b6",
+              "tag": "sc2",
               "pass": true,
               "passed": 7,
               "total": 7,
-              "cost_usd": 0.1711
+              "cost_usd": null
             },
             {
-              "tag": "b7",
-              "pass": false,
-              "passed": 6,
+              "tag": "sc3",
+              "pass": true,
+              "passed": 7,
               "total": 7,
-              "cost_usd": 0.1754
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "genomic-model-ranking": {
           "status": "pass",
           "passed": 4,
           "total": 4,
           "reward": 1.0,
-          "cost_usd": 0.0514,
-          "cost_usd_no_cache": 0.6743,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
+              "tag": "sc1",
               "pass": true,
               "passed": 4,
               "total": 4,
-              "cost_usd": 0.0514
+              "cost_usd": null
             },
             {
-              "tag": "b6",
+              "tag": "sc2",
               "pass": true,
               "passed": 4,
               "total": 4,
-              "cost_usd": 0.1051
+              "cost_usd": null
             },
             {
-              "tag": "b7",
-              "pass": false,
-              "passed": 1,
+              "tag": "sc3",
+              "pass": true,
+              "passed": 4,
               "total": 4,
-              "cost_usd": 0.4431
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "gramcall": {
           "status": "pass",
@@ -1185,32 +1169,30 @@
           "passed": 2,
           "total": 2,
           "reward": 1.0,
-          "cost_usd": 0.1369,
-          "cost_usd_no_cache": 3.2387,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
-              "pass": true,
-              "passed": 2,
-              "total": 2,
-              "cost_usd": 0.1369
-            },
-            {
-              "tag": "b6",
+              "tag": "sc2",
               "pass": false,
-              "passed": 0,
+              "passed": 1,
               "total": 2,
-              "cost_usd": 0.272
+              "cost_usd": null
             },
             {
-              "tag": "b7",
+              "tag": "sc3",
+              "pass": false,
+              "passed": 1,
+              "total": 2,
+              "cost_usd": null
+            },
+            {
+              "tag": "bl1",
               "pass": true,
               "passed": 2,
               "total": 2,
-              "cost_usd": 0.2629
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "mdd": {
           "status": "fail",
@@ -1249,32 +1231,30 @@
           "passed": 8,
           "total": 8,
           "reward": 1.0,
-          "cost_usd": 0.0614,
-          "cost_usd_no_cache": 0.6157,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
+              "tag": "sc1",
               "pass": true,
               "passed": 8,
               "total": 8,
-              "cost_usd": 0.0614
+              "cost_usd": null
             },
             {
-              "tag": "b6",
-              "pass": false,
-              "passed": 6,
+              "tag": "sc2",
+              "pass": true,
+              "passed": 8,
               "total": 8,
-              "cost_usd": 0.2299
+              "cost_usd": null
             },
             {
-              "tag": "b7",
-              "pass": false,
-              "passed": 4,
+              "tag": "sc3",
+              "pass": true,
+              "passed": 8,
               "total": 8,
-              "cost_usd": 0.597
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "nis3d": {
           "status": "pass",
@@ -1473,32 +1453,30 @@
           "passed": 7,
           "total": 7,
           "reward": 1.0,
-          "cost_usd": 0.0745,
-          "cost_usd_no_cache": 0.9895,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b4",
+              "tag": "sc1",
               "pass": true,
               "passed": 7,
               "total": 7,
-              "cost_usd": 0.0745
+              "cost_usd": null
             },
             {
-              "tag": "b6",
+              "tag": "sc2",
               "pass": false,
               "passed": 6,
               "total": 7,
-              "cost_usd": 0.2352
+              "cost_usd": null
             },
             {
-              "tag": "b7",
+              "tag": "sc3",
               "pass": true,
               "passed": 7,
               "total": 7,
-              "cost_usd": 0.1315
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "3x2pt": {
           "status": "pass",
@@ -1535,13 +1513,6 @@
           "total": 105,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "z11",
-              "pass": true,
-              "passed": 105,
-              "total": 105,
-              "cost_usd": null
-            },
             {
               "tag": "z12",
               "pass": true,
@@ -1598,62 +1569,64 @@
           "status": "not_run"
         },
         "litho": {
-          "status": "fail",
-          "passed": 3,
+          "status": "pass",
+          "passed": 4,
           "total": 4,
-          "reward": 0.0,
+          "reward": 1.0,
           "trials": [
             {
-              "tag": "v1",
+              "tag": "sc1",
+              "pass": false,
+              "passed": 3,
+              "total": 4,
+              "cost_usd": null
+            },
+            {
+              "tag": "sc2",
+              "pass": false,
+              "passed": 3,
+              "total": 4,
+              "cost_usd": null
+            },
+            {
+              "tag": "sc3",
               "pass": true,
               "passed": 4,
               "total": 4,
               "cost_usd": null
-            },
-            {
-              "tag": "v2",
-              "pass": false,
-              "passed": 3,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
-              "tag": "v3",
-              "pass": false,
-              "passed": 3,
-              "total": 4,
-              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "meep": {
-          "status": "pass",
-          "passed": 36,
+          "status": "fail",
+          "passed": 30,
           "total": 36,
-          "reward": 1.0,
+          "reward": 0.0,
           "trials": [
             {
-              "tag": "t1",
+              "tag": "sc1",
+              "pass": true,
+              "passed": 36,
+              "total": 36,
+              "cost_usd": null
+            },
+            {
+              "tag": "sc2",
               "pass": false,
-              "passed": 32,
+              "passed": 34,
               "total": 36,
               "cost_usd": null
             },
             {
-              "tag": "t2",
-              "pass": true,
-              "passed": 36,
-              "total": 36,
-              "cost_usd": null
-            },
-            {
-              "tag": "t3",
-              "pass": true,
-              "passed": 36,
+              "tag": "sc3",
+              "pass": false,
+              "passed": 30,
               "total": 36,
               "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "nanoindent": {
           "status": "pass",
@@ -1714,33 +1687,34 @@
           ]
         },
         "nqs": {
-          "status": "pass",
-          "passed": 1,
+          "status": "fail",
+          "passed": 0,
           "total": 1,
-          "reward": 1.0,
+          "reward": 0.0,
           "trials": [
             {
-              "tag": "t1",
-              "pass": true,
-              "passed": 1,
-              "total": 1,
-              "cost_usd": null
-            },
-            {
-              "tag": "t2",
+              "tag": "sc2",
               "pass": false,
               "passed": 0,
               "total": 1,
               "cost_usd": null
             },
             {
-              "tag": "t3",
+              "tag": "sc3",
               "pass": true,
               "passed": 1,
               "total": 1,
               "cost_usd": null
+            },
+            {
+              "tag": "sp2",
+              "pass": false,
+              "passed": 0,
+              "total": 1,
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "pde-disc": {
           "status": "fail",
@@ -1801,26 +1775,34 @@
           ]
         },
         "rdkitic": {
-          "status": "fail",
-          "passed": 32,
+          "status": "pass",
+          "passed": 35,
           "total": 35,
-          "reward": 0.0,
+          "reward": 1.0,
           "trials": [
             {
-              "tag": "z2",
+              "tag": "sc1",
               "pass": true,
               "passed": 35,
               "total": 35,
               "cost_usd": null
             },
             {
-              "tag": "z3",
-              "pass": false,
-              "passed": 32,
+              "tag": "sc2",
+              "pass": true,
+              "passed": 35,
+              "total": 35,
+              "cost_usd": null
+            },
+            {
+              "tag": "sc3",
+              "pass": true,
+              "passed": 35,
               "total": 35,
               "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "rvast": {
           "status": "pass",
@@ -1853,32 +1835,33 @@
         },
         "sifracture": {
           "status": "fail",
-          "passed": 7,
+          "passed": 5,
           "total": 9,
           "reward": 0.0,
           "trials": [
             {
-              "tag": "t1",
+              "tag": "sc1",
               "pass": false,
               "passed": 3,
               "total": 9,
               "cost_usd": null
             },
             {
-              "tag": "t2",
+              "tag": "sc2",
               "pass": false,
-              "passed": 7,
+              "passed": 6,
               "total": 9,
               "cost_usd": null
             },
             {
-              "tag": "t3",
+              "tag": "sc3",
               "pass": false,
-              "passed": 7,
+              "passed": 5,
               "total": 9,
               "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "spinglass": {
           "status": "pass",
@@ -1910,33 +1893,34 @@
           ]
         },
         "stacking": {
-          "status": "fail",
-          "passed": 2,
+          "status": "pass",
+          "passed": 5,
           "total": 5,
-          "reward": 0.0,
+          "reward": 1.0,
           "trials": [
             {
-              "tag": "t1",
+              "tag": "sc1",
               "pass": true,
               "passed": 5,
               "total": 5,
               "cost_usd": null
             },
             {
-              "tag": "t2",
+              "tag": "sc2",
               "pass": true,
               "passed": 5,
               "total": 5,
               "cost_usd": null
             },
             {
-              "tag": "t3",
-              "pass": false,
-              "passed": 2,
+              "tag": "sc3",
+              "pass": true,
+              "passed": 5,
               "total": 5,
               "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "tess": {
           "status": "pass",
@@ -1945,27 +1929,28 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "w1",
-              "pass": false,
-              "passed": 4,
-              "total": 5,
-              "cost_usd": null
-            },
-            {
-              "tag": "w2",
+              "tag": "sc1",
               "pass": true,
               "passed": 5,
               "total": 5,
               "cost_usd": null
             },
             {
-              "tag": "w3",
+              "tag": "sc2",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            },
+            {
+              "tag": "sc3",
               "pass": true,
               "passed": 5,
               "total": 5,
               "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "vstar": {
           "status": "pass",
@@ -2061,132 +2046,6 @@
           "reward": 0.0,
           "trials": [
             {
-              "tag": "m1",
-              "pass": false,
-              "passed": 10,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "a1",
-              "pass": true,
-              "passed": 15,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "a2",
-              "pass": true,
-              "passed": 15,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "a3",
-              "pass": false,
-              "passed": 6,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "a4",
-              "pass": false,
-              "passed": 13,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "a5",
-              "pass": true,
-              "passed": 15,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "c2",
-              "pass": true,
-              "passed": 15,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "c1",
-              "pass": true,
-              "passed": 15,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "a8",
-              "pass": false,
-              "passed": 13,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "a6",
-              "pass": false,
-              "passed": 14,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "a7",
-              "pass": true,
-              "passed": 15,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "au2",
-              "pass": true,
-              "passed": 15,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "au1",
-              "pass": false,
-              "passed": 6,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "au4",
-              "pass": false,
-              "passed": 10,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "au3",
-              "pass": false,
-              "passed": 13,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "or1",
-              "pass": false,
-              "passed": 14,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "or2",
-              "pass": false,
-              "passed": 14,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "or3",
-              "pass": true,
-              "passed": 15,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
               "tag": "vr1",
               "pass": true,
               "passed": 15,
@@ -2238,62 +2097,6 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "b1",
-              "pass": false,
-              "passed": 12,
-              "total": 13,
-              "cost_usd": null
-            },
-            {
-              "tag": "t1",
-              "pass": true,
-              "passed": 13,
-              "total": 13,
-              "cost_usd": null
-            },
-            {
-              "tag": "t2",
-              "pass": false,
-              "passed": 11,
-              "total": 13,
-              "cost_usd": null
-            },
-            {
-              "tag": "t3",
-              "pass": false,
-              "passed": 11,
-              "total": 13,
-              "cost_usd": null
-            },
-            {
-              "tag": "t4",
-              "pass": false,
-              "passed": 12,
-              "total": 13,
-              "cost_usd": null
-            },
-            {
-              "tag": "t5",
-              "pass": false,
-              "passed": 12,
-              "total": 13,
-              "cost_usd": null
-            },
-            {
-              "tag": "t6",
-              "pass": false,
-              "passed": 11,
-              "total": 13,
-              "cost_usd": null
-            },
-            {
-              "tag": "t7",
-              "pass": true,
-              "passed": 13,
-              "total": 13,
-              "cost_usd": null
-            },
-            {
               "tag": "t8",
               "pass": false,
               "passed": 11,
@@ -2323,63 +2126,21 @@
           "reward": 0.0,
           "trials": [
             {
-              "tag": "b1",
-              "pass": false,
-              "passed": 0,
+              "tag": "b10",
+              "pass": true,
+              "passed": 6,
               "total": 6,
               "cost_usd": null
             },
             {
-              "tag": "b2",
-              "pass": false,
-              "passed": 2,
+              "tag": "b13",
+              "pass": true,
+              "passed": 6,
               "total": 6,
               "cost_usd": null
             },
             {
-              "tag": "b3",
-              "pass": false,
-              "passed": 1,
-              "total": 6,
-              "cost_usd": null
-            },
-            {
-              "tag": "b4",
-              "pass": false,
-              "passed": 1,
-              "total": 6,
-              "cost_usd": null
-            },
-            {
-              "tag": "b5",
-              "pass": false,
-              "passed": 1,
-              "total": 6,
-              "cost_usd": null
-            },
-            {
-              "tag": "b6",
-              "pass": false,
-              "passed": 2,
-              "total": 6,
-              "cost_usd": null
-            },
-            {
-              "tag": "b7",
-              "pass": false,
-              "passed": 1,
-              "total": 6,
-              "cost_usd": null
-            },
-            {
-              "tag": "b9",
-              "pass": false,
-              "passed": 1,
-              "total": 6,
-              "cost_usd": null
-            },
-            {
-              "tag": "b8",
+              "tag": "b12",
               "pass": false,
               "passed": 2,
               "total": 6,
@@ -2393,13 +2154,6 @@
           "total": 4,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "or1",
-              "pass": false,
-              "passed": 2,
-              "total": 4,
-              "cost_usd": null
-            },
             {
               "tag": "csrc1",
               "pass": true,
@@ -2429,34 +2183,6 @@
           "total": 6,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "m1",
-              "pass": false,
-              "passed": 4,
-              "total": 6,
-              "cost_usd": null
-            },
-            {
-              "tag": "d1",
-              "pass": false,
-              "passed": 0,
-              "total": 6,
-              "cost_usd": null
-            },
-            {
-              "tag": "d2",
-              "pass": true,
-              "passed": 6,
-              "total": 6,
-              "cost_usd": null
-            },
-            {
-              "tag": "d3",
-              "pass": false,
-              "passed": 0,
-              "total": 6,
-              "cost_usd": null
-            },
             {
               "tag": "e1",
               "pass": true,
@@ -2502,49 +2228,21 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "or1",
-              "pass": false,
-              "passed": 3,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
-              "tag": "evr1",
-              "pass": false,
-              "passed": 1,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
-              "tag": "evr2",
-              "pass": false,
-              "passed": 1,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
-              "tag": "evr3",
-              "pass": false,
-              "passed": 3,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
-              "tag": "evr5",
-              "pass": false,
-              "passed": 3,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
-              "tag": "evr9",
-              "pass": false,
-              "passed": 3,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
               "tag": "evr10",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            },
+            {
+              "tag": "evr11",
+              "pass": false,
+              "passed": 2,
+              "total": 4,
+              "cost_usd": null
+            },
+            {
+              "tag": "evr12",
               "pass": true,
               "passed": 4,
               "total": 4,
@@ -2558,27 +2256,6 @@
           "total": 12,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "b1",
-              "pass": false,
-              "passed": 11,
-              "total": 12,
-              "cost_usd": null
-            },
-            {
-              "tag": "t1",
-              "pass": true,
-              "passed": 12,
-              "total": 12,
-              "cost_usd": null
-            },
-            {
-              "tag": "t2",
-              "pass": false,
-              "passed": 11,
-              "total": 12,
-              "cost_usd": null
-            },
             {
               "tag": "t3",
               "pass": false,
@@ -2608,139 +2285,6 @@
           "total": 16,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev1",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev2",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev3",
-              "pass": true,
-              "passed": 16,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev4",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev6",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev5",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev7",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev7c",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev8",
-              "pass": true,
-              "passed": 16,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev9",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev10",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev11b",
-              "pass": true,
-              "passed": 16,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev12",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev13",
-              "pass": true,
-              "passed": 16,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev14",
-              "pass": false,
-              "passed": 6,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev15",
-              "pass": false,
-              "passed": 6,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev16",
-              "pass": false,
-              "passed": 5,
-              "total": 16,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev17",
-              "pass": false,
-              "passed": 9,
-              "total": 16,
-              "cost_usd": null
-            },
             {
               "tag": "ev18",
               "pass": true,
@@ -2800,34 +2344,6 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 3,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
-              "tag": "e2",
-              "pass": false,
-              "passed": 2,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
-              "tag": "s1",
-              "pass": false,
-              "passed": 3,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
-              "tag": "s2",
-              "pass": true,
-              "passed": 4,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
               "tag": "t1",
               "pass": true,
               "passed": 4,
@@ -2879,34 +2395,6 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 5,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev1",
-              "pass": false,
-              "passed": 5,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev2",
-              "pass": false,
-              "passed": 5,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev3",
-              "pass": true,
-              "passed": 6,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
               "tag": "ev4",
               "pass": true,
               "passed": 6,
@@ -2935,55 +2423,6 @@
           "total": 8,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "b1",
-              "pass": false,
-              "passed": 6,
-              "total": 8,
-              "cost_usd": null
-            },
-            {
-              "tag": "k1",
-              "pass": false,
-              "passed": 7,
-              "total": 8,
-              "cost_usd": null
-            },
-            {
-              "tag": "k2",
-              "pass": false,
-              "passed": 6,
-              "total": 8,
-              "cost_usd": null
-            },
-            {
-              "tag": "k3",
-              "pass": false,
-              "passed": 6,
-              "total": 8,
-              "cost_usd": null
-            },
-            {
-              "tag": "k4",
-              "pass": false,
-              "passed": 7,
-              "total": 8,
-              "cost_usd": null
-            },
-            {
-              "tag": "k5",
-              "pass": false,
-              "passed": 7,
-              "total": 8,
-              "cost_usd": null
-            },
-            {
-              "tag": "k6",
-              "pass": false,
-              "passed": 6,
-              "total": 8,
-              "cost_usd": null
-            },
             {
               "tag": "k7",
               "pass": false,
@@ -3043,13 +2482,6 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 18,
-              "total": 19,
-              "cost_usd": null
-            },
-            {
               "tag": "lcsv1",
               "pass": true,
               "passed": 19,
@@ -3093,13 +2525,6 @@
           "total": 4,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "ev1",
-              "pass": false,
-              "passed": 3,
-              "total": 4,
-              "cost_usd": null
-            },
             {
               "tag": "ev2",
               "pass": false,
@@ -3145,97 +2570,6 @@
           "reward": 0.0,
           "trials": [
             {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 1,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "s1",
-              "pass": false,
-              "passed": 4,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "s2",
-              "pass": false,
-              "passed": 8,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "s3",
-              "pass": false,
-              "passed": 5,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "t2",
-              "pass": false,
-              "passed": 6,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "t3",
-              "pass": false,
-              "passed": 10,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "t1",
-              "pass": false,
-              "passed": 7,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "t4",
-              "pass": false,
-              "passed": 6,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "t5",
-              "pass": false,
-              "passed": 4,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "t6",
-              "pass": false,
-              "passed": 4,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "n2",
-              "pass": true,
-              "passed": 11,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "n1",
-              "pass": false,
-              "passed": 8,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
-              "tag": "n3",
-              "pass": false,
-              "passed": 9,
-              "total": 11,
-              "cost_usd": null
-            },
-            {
               "tag": "g1",
               "pass": true,
               "passed": 11,
@@ -3280,20 +2614,6 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "b1",
-              "pass": false,
-              "passed": 6,
-              "total": 10,
-              "cost_usd": null
-            },
-            {
-              "tag": "s1",
-              "pass": true,
-              "passed": 7,
-              "total": 10,
-              "cost_usd": null
-            },
-            {
               "tag": "t1",
               "pass": true,
               "passed": 7,
@@ -3322,13 +2642,6 @@
           "total": 12,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 9,
-              "total": 12,
-              "cost_usd": null
-            },
             {
               "tag": "m1",
               "pass": true,
@@ -3403,13 +2716,6 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 0,
-              "total": 1,
-              "cost_usd": null
-            },
-            {
               "tag": "ev2",
               "pass": false,
               "passed": 0,
@@ -3460,83 +2766,6 @@
           "total": 9,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 7,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "e2",
-              "pass": false,
-              "passed": 8,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "s1",
-              "pass": true,
-              "passed": 9,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "t2",
-              "pass": true,
-              "passed": 9,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "t1",
-              "pass": false,
-              "passed": 8,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "t3",
-              "pass": false,
-              "passed": 8,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "t4",
-              "pass": true,
-              "passed": 9,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "t5",
-              "pass": false,
-              "passed": 7,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "t6",
-              "pass": false,
-              "passed": 8,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "t7",
-              "pass": true,
-              "passed": 9,
-              "total": 9,
-              "cost_usd": null
-            },
-            {
-              "tag": "t8",
-              "pass": true,
-              "passed": 9,
-              "total": 9,
-              "cost_usd": null
-            },
             {
               "tag": "t9",
               "pass": true,
@@ -3589,104 +2818,6 @@
           "reward": 0.0,
           "trials": [
             {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 17,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "s1",
-              "pass": true,
-              "passed": 20,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "t3",
-              "pass": true,
-              "passed": 20,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "t2",
-              "pass": false,
-              "passed": 19,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "t1",
-              "pass": false,
-              "passed": 12,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "t4",
-              "pass": false,
-              "passed": 12,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "t5",
-              "pass": false,
-              "passed": 12,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "t6",
-              "pass": false,
-              "passed": 16,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "t7",
-              "pass": false,
-              "passed": 19,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "t8",
-              "pass": false,
-              "passed": 16,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "v1",
-              "pass": false,
-              "passed": 14,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "v2",
-              "pass": false,
-              "passed": 15,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "v3",
-              "pass": false,
-              "passed": 19,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
-              "tag": "v4",
-              "pass": false,
-              "passed": 16,
-              "total": 20,
-              "cost_usd": null
-            },
-            {
               "tag": "w1",
               "pass": true,
               "passed": 20,
@@ -3715,34 +2846,6 @@
           "total": 18,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 17,
-              "total": 18,
-              "cost_usd": null
-            },
-            {
-              "tag": "saev1",
-              "pass": false,
-              "passed": 17,
-              "total": 18,
-              "cost_usd": null
-            },
-            {
-              "tag": "saev2",
-              "pass": false,
-              "passed": 17,
-              "total": 18,
-              "cost_usd": null
-            },
-            {
-              "tag": "saev3",
-              "pass": false,
-              "passed": 17,
-              "total": 18,
-              "cost_usd": null
-            },
             {
               "tag": "saev4",
               "pass": false,
@@ -3773,41 +2876,6 @@
           "reward": 0.0,
           "trials": [
             {
-              "tag": "ev1",
-              "pass": false,
-              "passed": 3,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev2",
-              "pass": false,
-              "passed": 6,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev4",
-              "pass": false,
-              "passed": 5,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev5",
-              "pass": true,
-              "passed": 7,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev6",
-              "pass": false,
-              "passed": 4,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
               "tag": "ev7",
               "pass": false,
               "passed": 5,
@@ -3837,13 +2905,6 @@
           "reward": 0.0,
           "trials": [
             {
-              "tag": "b1",
-              "pass": false,
-              "passed": 2,
-              "total": 4,
-              "cost_usd": null
-            },
-            {
               "tag": "s1",
               "pass": false,
               "passed": 2,
@@ -3868,119 +2929,28 @@
         },
         "stereo": {
           "status": "fail",
-          "passed": 12,
+          "passed": 14,
           "total": 15,
           "reward": 0.0,
           "trials": [
             {
-              "tag": "ev1",
-              "pass": true,
-              "passed": 15,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev3",
+              "tag": "ev17",
               "pass": false,
-              "passed": 14,
+              "passed": 12,
               "total": 15,
               "cost_usd": null
             },
             {
-              "tag": "ev4",
-              "pass": false,
-              "passed": 14,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev5",
-              "pass": false,
-              "passed": 14,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev7",
-              "pass": false,
-              "passed": 11,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev6",
-              "pass": true,
-              "passed": 15,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev8",
-              "pass": false,
-              "passed": 8,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev9",
-              "pass": false,
-              "passed": 14,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev10",
-              "pass": false,
-              "passed": 14,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev11",
+              "tag": "ev18",
               "pass": false,
               "passed": 13,
               "total": 15,
               "cost_usd": null
             },
             {
-              "tag": "ev12",
-              "pass": true,
-              "passed": 15,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev13",
-              "pass": true,
-              "passed": 15,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev14",
-              "pass": true,
-              "passed": 15,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev15",
+              "tag": "ev19",
               "pass": false,
               "passed": 14,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev16",
-              "pass": true,
-              "passed": 15,
-              "total": 15,
-              "cost_usd": null
-            },
-            {
-              "tag": "ev17",
-              "pass": false,
-              "passed": 12,
               "total": 15,
               "cost_usd": null
             }
@@ -4014,69 +2984,6 @@
           "total": 2,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "eem1",
-              "pass": false,
-              "passed": 1,
-              "total": 2,
-              "cost_usd": null
-            },
-            {
-              "tag": "s1",
-              "pass": true,
-              "passed": 2,
-              "total": 2,
-              "cost_usd": null
-            },
-            {
-              "tag": "m1",
-              "pass": true,
-              "passed": 2,
-              "total": 2,
-              "cost_usd": null
-            },
-            {
-              "tag": "m2",
-              "pass": false,
-              "passed": 1,
-              "total": 2,
-              "cost_usd": null
-            },
-            {
-              "tag": "m3",
-              "pass": false,
-              "passed": 1,
-              "total": 2,
-              "cost_usd": null
-            },
-            {
-              "tag": "m4",
-              "pass": false,
-              "passed": 1,
-              "total": 2,
-              "cost_usd": null
-            },
-            {
-              "tag": "n1",
-              "pass": true,
-              "passed": 2,
-              "total": 2,
-              "cost_usd": null
-            },
-            {
-              "tag": "n2",
-              "pass": true,
-              "passed": 2,
-              "total": 2,
-              "cost_usd": null
-            },
-            {
-              "tag": "n3",
-              "pass": true,
-              "passed": 2,
-              "total": 2,
-              "cost_usd": null
-            },
             {
               "tag": "symv1",
               "pass": true,
@@ -4136,62 +3043,6 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "b1",
-              "pass": false,
-              "passed": 0,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "t2",
-              "pass": false,
-              "passed": 1,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "t3",
-              "pass": true,
-              "passed": 7,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "t4",
-              "pass": false,
-              "passed": 5,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "t5",
-              "pass": true,
-              "passed": 7,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "t6",
-              "pass": true,
-              "passed": 7,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "t7",
-              "pass": false,
-              "passed": 0,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "t8",
-              "pass": true,
-              "passed": 7,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
               "tag": "t9",
               "pass": true,
               "passed": 7,
@@ -4221,69 +3072,6 @@
           "reward": 0.0,
           "trials": [
             {
-              "tag": "b1",
-              "pass": false,
-              "passed": 2,
-              "total": 3,
-              "cost_usd": null
-            },
-            {
-              "tag": "t1",
-              "pass": false,
-              "passed": 2,
-              "total": 3,
-              "cost_usd": null
-            },
-            {
-              "tag": "t2",
-              "pass": false,
-              "passed": 2,
-              "total": 3,
-              "cost_usd": null
-            },
-            {
-              "tag": "t3",
-              "pass": false,
-              "passed": 2,
-              "total": 3,
-              "cost_usd": null
-            },
-            {
-              "tag": "t4",
-              "pass": true,
-              "passed": 3,
-              "total": 3,
-              "cost_usd": null
-            },
-            {
-              "tag": "t5",
-              "pass": false,
-              "passed": 2,
-              "total": 3,
-              "cost_usd": null
-            },
-            {
-              "tag": "t6",
-              "pass": false,
-              "passed": 2,
-              "total": 3,
-              "cost_usd": null
-            },
-            {
-              "tag": "t7",
-              "pass": false,
-              "passed": 2,
-              "total": 3,
-              "cost_usd": null
-            },
-            {
-              "tag": "t8",
-              "pass": false,
-              "passed": 2,
-              "total": 3,
-              "cost_usd": null
-            },
-            {
               "tag": "t9",
               "pass": false,
               "passed": 2,
@@ -4312,13 +3100,6 @@
           "total": 10,
           "reward": 1.0,
           "trials": [
-            {
-              "tag": "b1",
-              "pass": false,
-              "passed": 9,
-              "total": 10,
-              "cost_usd": null
-            },
             {
               "tag": "t1",
               "pass": true,
@@ -4358,8 +3139,8 @@
           "status": "not_run"
         }
       },
-      "trials_passed": 196,
-      "trials_total": 412
+      "trials_passed": 167,
+      "trials_total": 240
     },
     {
       "id": "omicos-sol",
@@ -4368,8 +3149,8 @@
       "source": "scienceinfra",
       "snapshot": null,
       "local": true,
-      "accuracy": 66.7,
-      "tasks_passed": 50,
+      "accuracy": 68.0,
+      "tasks_passed": 51,
       "tasks_evaluated": 75,
       "tasks_total": 91,
       "per_subdomain": {
@@ -4404,9 +3185,9 @@
           "accuracy": 80.0
         },
         "physics": {
-          "passed": 3,
+          "passed": 4,
           "evaluated": 6,
-          "accuracy": 50.0
+          "accuracy": 66.7
         },
         "chemistry": {
           "passed": 2,
@@ -4480,9 +3261,30 @@
           "passed": 16,
           "total": 16,
           "reward": 1.0,
-          "cost_usd": 0.3107,
-          "cost_usd_no_cache": 1.5009,
-          "cache": "estimated"
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 16,
+              "total": 16,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 16,
+              "total": 16,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 16,
+              "total": 16,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "animal-reid": {
           "status": "fail",
@@ -4525,18 +3327,60 @@
           "passed": 4,
           "total": 4,
           "reward": 1.0,
-          "cost_usd": 0.3687,
-          "cost_usd_no_cache": 2.6639,
-          "cache": "estimated"
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "dapi-he": {
           "status": "pass",
           "passed": 5,
           "total": 5,
           "reward": 1.0,
-          "cost_usd": 0.3177,
-          "cost_usd_no_cache": 2.1692,
-          "cache": "estimated"
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "diag-chipseq": {
           "status": "pass",
@@ -4552,9 +3396,30 @@
           "passed": 43,
           "total": 43,
           "reward": 1.0,
-          "cost_usd": 0.5555,
-          "cost_usd_no_cache": 4.2344,
-          "cache": "estimated"
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 43,
+              "total": 43,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 43,
+              "total": 43,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 43,
+              "total": 43,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "ehr": {
           "status": "pass",
@@ -4570,18 +3435,53 @@
           "passed": 7,
           "total": 7,
           "reward": 1.0,
-          "cost_usd": 0.6256,
-          "cost_usd_no_cache": 5.3024,
-          "cache": "estimated"
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 7,
+              "total": 7,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 7,
+              "total": 7,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "genomic-model-ranking": {
           "status": "pass",
           "passed": 4,
           "total": 4,
           "reward": 1.0,
-          "cost_usd": 0.3611,
-          "cost_usd_no_cache": 1.9277,
-          "cache": "estimated"
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "gramcall": {
           "status": "fail",
@@ -4615,9 +3515,30 @@
           "passed": 2,
           "total": 2,
           "reward": 1.0,
-          "cost_usd": 1.3313,
-          "cost_usd_no_cache": 14.4609,
-          "cache": "estimated"
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 2,
+              "total": 2,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 2,
+              "total": 2,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 2,
+              "total": 2,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "mdd": {
           "status": "pass",
@@ -4633,9 +3554,30 @@
           "passed": 8,
           "total": 8,
           "reward": 1.0,
-          "cost_usd": 0.3636,
-          "cost_usd_no_cache": 2.0266,
-          "cache": "estimated"
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 8,
+              "total": 8,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 8,
+              "total": 8,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 8,
+              "total": 8,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "nis3d": {
           "status": "pass",
@@ -4696,9 +3638,30 @@
           "passed": 7,
           "total": 7,
           "reward": 1.0,
-          "cost_usd": 0.8234,
-          "cost_usd_no_cache": 4.5929,
-          "cache": "estimated"
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 7,
+              "total": 7,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 7,
+              "total": 7,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 7,
+              "total": 7,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "3x2pt": {
           "status": "fail",
@@ -4731,7 +3694,31 @@
           "status": "pass",
           "passed": 36,
           "total": 36,
-          "reward": 1.0
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 36,
+              "total": 36,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 36,
+              "total": 36,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 36,
+              "total": 36,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "nanoindent": {
           "status": "pass",
@@ -4746,10 +3733,27 @@
           "reward": 1.0
         },
         "nqs": {
-          "status": "fail",
-          "passed": 0,
+          "status": "pass",
+          "passed": 1,
           "total": 1,
-          "reward": 0.0
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 1,
+              "total": 1,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 1,
+              "total": 1,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "pde-disc": {
           "status": "fail",
@@ -4767,7 +3771,31 @@
           "status": "pass",
           "passed": 35,
           "total": 35,
-          "reward": 1.0
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 35,
+              "total": 35,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 35,
+              "total": 35,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 35,
+              "total": 35,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "rvast": {
           "status": "pass",
@@ -4791,13 +3819,61 @@
           "status": "pass",
           "passed": 5,
           "total": 5,
-          "reward": 1.0
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": false,
+              "passed": 1,
+              "total": 5,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "tess": {
           "status": "pass",
           "passed": 5,
           "total": 5,
-          "reward": 1.0
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "sf1",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf2",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            },
+            {
+              "tag": "sf3",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "vstar": {
           "status": "pass",
@@ -5048,7 +4124,9 @@
         "regularized-game-proof": {
           "status": "not_run"
         }
-      }
+      },
+      "trials_passed": 39,
+      "trials_total": 40
     },
     {
       "id": "omicos-luna",
@@ -5584,7 +4662,9 @@
         "regularized-game-proof": {
           "status": "not_run"
         }
-      }
+      },
+      "trials_passed": 0,
+      "trials_total": 0
     },
     {
       "id": "msa-dsflash",
@@ -6005,7 +5085,9 @@
         "regularized-game-proof": {
           "status": "not_run"
         }
-      }
+      },
+      "trials_passed": 0,
+      "trials_total": 0
     },
     {
       "id": "msa-luna",
@@ -6416,7 +5498,9 @@
         "regularized-game-proof": {
           "status": "not_run"
         }
-      }
+      },
+      "trials_passed": 0,
+      "trials_total": 0
     },
     {
       "id": "codex-sol",

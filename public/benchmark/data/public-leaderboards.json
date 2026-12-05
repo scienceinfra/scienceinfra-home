@@ -1,12 +1,12 @@
 {
-  "fetched_at": "2026-11-28",
+  "fetched_at": "2026-12-04",
   "footnote": "Public numbers are not strictly comparable to the ScienceInfra runs above: the official leaderboard averages 3 trials per task; vals.ai uses 1 run on the 70-task v0.1 release, which has 19 life-science tasks versus our 25; snorkel.ai republishes the official leaderboard's numbers rather than running its own evaluation.",
   "sources": [
     {
       "id": "official",
       "label": "Terminal-Bench-Science official leaderboard",
       "url": "https://www.terminal-bench-science.ai/",
-      "method": "transcribed (offline snapshot, --no-fetch)",
+      "method": "fetched",
       "trials": "averages 3 trials per task",
       "task_version": "v0.1 (official site's current task set)"
     },
@@ -59,7 +59,7 @@
         "model": "Fable 5.1",
         "org": "Anthropic",
         "model_release_date": "2026-09-01",
-        "overall_accuracy": 40.0,
+        "overall_accuracy": 40,
         "life_accuracy": 38.6,
         "life_tasks": 57,
         "life_passes": 22,
@@ -71,7 +71,7 @@
         "model": "Opus 5",
         "org": "Anthropic",
         "model_release_date": "2026-07-24",
-        "overall_accuracy": 30.0,
+        "overall_accuracy": 30,
         "life_accuracy": 29.8,
         "life_tasks": 57,
         "life_passes": 17,
@@ -216,7 +216,7 @@
         "org": "OpenAI",
         "model_release_date": "2026-08-13",
         "overall_accuracy": 3.8,
-        "life_accuracy": 0.0,
+        "life_accuracy": 0,
         "life_tasks": 57,
         "life_passes": 0,
         "cost_usd": 1120.15

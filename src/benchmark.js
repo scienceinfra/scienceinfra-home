@@ -101,18 +101,23 @@
   const passCount = (a, tasks) => tasks.filter((t) => (a.per_task[t.id] || {}).status === 'pass').length;
 
   // Arms with repeated runs carry per-task trials; scored like the official
-  // leaderboard: passes over all recorded trials (e.g. life 19 tasks x 3 = 57).
-  // A task that was not run adds 3 failed trials, so it still weighs in.
+  // leaderboard (3 trials per task): each task counts its latest 3 valid runs
+  // and a shortfall counts as failed runs, so every task weighs 3 (e.g. life
+  // 19 tasks x 3 = 57, all domains 70 x 3 = 210). A run with only a status
+  // row counts as one of its 3.
   const TRIALS_PER_TASK = 3;
-  const trialsOf = (a, tasks) => tasks.flatMap((t) => (a.per_task[t.id] || {}).trials || []);
+  const trialsOf = (a, tasks) => tasks.flatMap((t) => ((a.per_task[t.id] || {}).trials || []).slice(-TRIALS_PER_TASK));
   const hasTrials = (a, tasks) => tasks.some((t) => ((a.per_task[t.id] || {}).trials || []).length > 1);
+  const taskRuns = (c) => {
+    const tr = (c.trials || []).slice(-TRIALS_PER_TASK);
+    if (tr.length) return tr.map((x) => x.pass);
+    return (c.status || 'not_run') === 'not_run' ? [] : [c.status === 'pass'];
+  };
   const trialScore = (a, tasks) => {
     let passed = 0, total = 0;
     for (const t of tasks) {
-      const c = a.per_task[t.id] || {}, tr = c.trials || [];
-      if (tr.length) { passed += tr.filter((x) => x.pass).length; total += tr.length; }
-      else if ((c.status || 'not_run') === 'not_run') total += TRIALS_PER_TASK;
-      else { passed += c.status === 'pass' ? 1 : 0; total += 1; }
+      passed += taskRuns(a.per_task[t.id] || {}).filter(Boolean).length;
+      total += TRIALS_PER_TASK;
     }
     return { passed, total };
   };
@@ -124,12 +129,12 @@
   // what it actually is: mostly not run. "All domains" keeps its existing,
   // documented semantics (an unrun official task always counts as failed).
   // Actual recorded runs (no padding for unrun tasks): passes / runs.
+  // (at most the latest 3 per task, the same runs the score counts).
   const runCount = (a, tasks) => {
     let passed = 0, total = 0;
     for (const t of tasks) {
-      const c = a.per_task[t.id] || {}, tr = c.trials || [];
-      if (tr.length) { passed += tr.filter((x) => x.pass).length; total += tr.length; }
-      else if ((c.status || 'not_run') !== 'not_run') { passed += c.status === 'pass' ? 1 : 0; total += 1; }
+      const r = taskRuns(a.per_task[t.id] || {});
+      passed += r.filter(Boolean).length; total += r.length;
     }
     return { passed, total };
   };
@@ -147,12 +152,16 @@
       }
       if (hasTrials(a, split.v01)) {
         const { passed, total } = trialScore(a, split.v01);
-        return { acc: (100 * passed) / total, passed, total, run: true, trials: `${total} runs` };
+        return { acc: (100 * passed) / total, passed, total, run: true, trials: `${total} runs · latest 3 per task` };
       }
       const passed = passCount(a, split.v01);
       return { acc: (100 * passed) / split.v01.length, passed, total: split.v01.length, run: true };
     }
     const passed = passCount(a, split.v01);
+    if (dom === 'all' && hasTrials(a, split.v01)) {
+      const ts = trialScore(a, split.v01);
+      return { acc: (100 * ts.passed) / ts.total, passed: ts.passed, total: ts.total, run: true, trials: `${ts.total} runs · latest 3 per task`, allTrials: true };
+    }
     if (dom === 'all') return { acc: (100 * passed) / DOMAIN.all.tasks, passed, total: DOMAIN.all.tasks, run: true, partial: true, ev: evaluatedCount(a, split.v01) };
     return { acc: 0, passed: 0, total: DOMAIN[dom].tasks, run: false };
   }

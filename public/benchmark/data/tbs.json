@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "in_progress": true,
   "domains": {
     "life-sciences": {
@@ -593,8 +593,8 @@
       "source": "scienceinfra",
       "snapshot": null,
       "local": true,
-      "accuracy": 70.6,
-      "tasks_passed": 60,
+      "accuracy": 69.4,
+      "tasks_passed": 59,
       "tasks_evaluated": 85,
       "tasks_total": 91,
       "per_subdomain": {
@@ -669,9 +669,9 @@
           "accuracy": 66.7
         },
         "atmospheric-sciences": {
-          "passed": 3,
+          "passed": 2,
           "evaluated": 3,
-          "accuracy": 100.0
+          "accuracy": 66.7
         },
         "ocean-sciences": {
           "passed": 1,
@@ -2953,29 +2953,29 @@
           "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "sparse": {
-          "status": "pass",
-          "passed": 7,
+          "status": "fail",
+          "passed": 4,
           "total": 7,
-          "reward": 1.0,
+          "reward": 0.0,
           "trials": [
             {
-              "tag": "z14",
-              "pass": false,
-              "passed": 5,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "z13",
-              "pass": false,
-              "passed": 4,
-              "total": 7,
-              "cost_usd": null
-            },
-            {
-              "tag": "z18",
+              "tag": "z23",
               "pass": true,
               "passed": 7,
+              "total": 7,
+              "cost_usd": null
+            },
+            {
+              "tag": "z24",
+              "pass": true,
+              "passed": 7,
+              "total": 7,
+              "cost_usd": null
+            },
+            {
+              "tag": "z22",
+              "pass": false,
+              "passed": 4,
               "total": 7,
               "cost_usd": null
             }
@@ -3238,7 +3238,7 @@
           "status": "not_run"
         }
       },
-      "trials_passed": 170,
+      "trials_passed": 171,
       "trials_total": 250
     },
     {
@@ -4100,6 +4100,13 @@
               "passed": 15,
               "total": 16,
               "cost_usd": null
+            },
+            {
+              "tag": "sg7",
+              "pass": true,
+              "passed": 15,
+              "total": 16,
+              "cost_usd": null
             }
           ],
           "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
@@ -4739,8 +4746,10 @@
           "status": "not_run"
         }
       },
-      "trials_passed": 85,
-      "trials_total": 102
+      "trials_passed": 86,
+      "trials_total": 103,
+      "scoring": "completed",
+      "caveat": "Completed runs only: the gpt-6.1-sol 3-run gap-fill is still running (paused 2026-12-05 by provider 503 / quota). Interrupted and not-yet-run attempts are excluded, not counted as failures; the final score uses all 3 runs per task and replaces this one when the gap-fill completes."
     },
     {
       "id": "omicos-luna",

@@ -620,14 +620,23 @@ svg.pareto .pt .a{font-size:9.5px;fill:var(--fg-30)}
     if (tr.length) return tr.map((x) => x.pass);
     return (c.status || 'not_run') === 'not_run' ? [] : [c.status === 'pass'];
   };
+  // An arm whose repeat runs are still being filled in (a.scoring ===
+  // 'completed', set by the exporter) is scored on the runs that actually
+  // finished: interrupted / not-yet-run attempts are neither failures nor in
+  // the denominator, and the row says so. Every other arm pads to 3 per task.
+  const completedOnly = (a) => a.scoring === 'completed';
   const trialScore = (a, tasks) => {
     let passed = 0, total = 0;
     for (const t of tasks) {
-      passed += taskRuns(a.per_task[t.id] || {}).filter(Boolean).length;
-      total += TRIALS_PER_TASK;
+      const r = taskRuns(a.per_task[t.id] || {});
+      passed += r.filter(Boolean).length;
+      total += completedOnly(a) ? r.length : TRIALS_PER_TASK;
     }
     return { passed, total };
   };
+  const trialsLabel = (a, total) => completedOnly(a)
+    ? `${total} completed runs · gap-fill in progress, final score pending`
+    : `${total} runs · latest 3 per task`;
 
   // An arm only counts as having "run" a single domain (life / physical) if
   // it covers at least half that domain's v0.1 tasks -- otherwise a handful
@@ -659,7 +668,7 @@ svg.pareto .pt .a{font-size:9.5px;fill:var(--fg-30)}
       }
       if (hasTrials(a, split.v01)) {
         const { passed, total } = trialScore(a, split.v01);
-        return { acc: (100 * passed) / total, passed, total, run: true, trials: `${total} runs · latest 3 per task` };
+        return { acc: (100 * passed) / total, passed, total, run: true, trials: trialsLabel(a, total) };
       }
       const passed = passCount(a, split.v01);
       return { acc: (100 * passed) / split.v01.length, passed, total: split.v01.length, run: true };
@@ -667,7 +676,7 @@ svg.pareto .pt .a{font-size:9.5px;fill:var(--fg-30)}
     const passed = passCount(a, split.v01);
     if (dom === 'all' && hasTrials(a, split.v01)) {
       const ts = trialScore(a, split.v01);
-      return { acc: (100 * ts.passed) / ts.total, passed: ts.passed, total: ts.total, run: true, trials: `${ts.total} runs · latest 3 per task`, allTrials: true };
+      return { acc: (100 * ts.passed) / ts.total, passed: ts.passed, total: ts.total, run: true, trials: trialsLabel(a, ts.total), allTrials: true };
     }
     if (dom === 'all') return { acc: (100 * passed) / DOMAIN.all.tasks, passed, total: DOMAIN.all.tasks, run: true, partial: true, ev: evaluatedCount(a, split.v01) };
     return { acc: 0, passed: 0, total: DOMAIN[dom].tasks, run: false };

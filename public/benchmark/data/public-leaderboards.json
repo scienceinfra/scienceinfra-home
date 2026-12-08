@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06",
+  "fetched_at": "2026-12-08",
   "footnote": "Public numbers are not strictly comparable to the ScienceInfra runs above: the official leaderboard averages 3 trials per task; vals.ai uses 1 run on the 70-task v0.1 release, which has 19 life-science tasks versus our 25; snorkel.ai republishes the official leaderboard's numbers rather than running its own evaluation.",
   "sources": [
     {
@@ -31,6 +31,18 @@
     "official": [
       {
         "rank": 1,
+        "agent": "GitHub Copilot",
+        "model": "Copilot Fusion",
+        "org": "GitHub",
+        "model_release_date": "2026-11-17",
+        "overall_accuracy": 78.1,
+        "life_accuracy": 73.7,
+        "life_tasks": 57,
+        "life_passes": 42,
+        "cost_usd": 1279.1
+      },
+      {
+        "rank": 2,
         "agent": "Codex",
         "model": "GPT-6 Astra",
         "org": "OpenAI",
@@ -42,7 +54,7 @@
         "cost_usd": 4997.46
       },
       {
-        "rank": 2,
+        "rank": 3,
         "agent": "Claude Code",
         "model": "Opus 5.5",
         "org": "Anthropic",
@@ -54,7 +66,7 @@
         "cost_usd": 4874.26
       },
       {
-        "rank": 3,
+        "rank": 4,
         "agent": "Claude Code",
         "model": "Fable 5.1",
         "org": "Anthropic",
@@ -66,7 +78,7 @@
         "cost_usd": 6247.14
       },
       {
-        "rank": 4,
+        "rank": 5,
         "agent": "Claude Code",
         "model": "Opus 5",
         "org": "Anthropic",
@@ -78,7 +90,7 @@
         "cost_usd": 6992.68
       },
       {
-        "rank": 5,
+        "rank": 6,
         "agent": "Codex",
         "model": "GPT-5.6 Sol",
         "org": "OpenAI",
@@ -90,7 +102,7 @@
         "cost_usd": 4221.87
       },
       {
-        "rank": 6,
+        "rank": 7,
         "agent": "Claude Code",
         "model": "Fable 5",
         "org": "Anthropic",
@@ -102,7 +114,7 @@
         "cost_usd": 14175.95
       },
       {
-        "rank": 7,
+        "rank": 8,
         "agent": "Codex",
         "model": "DeepSeek V4.1 Flash",
         "org": "OpenAI",
@@ -114,7 +126,7 @@
         "cost_usd": 385.93
       },
       {
-        "rank": 8,
+        "rank": 9,
         "agent": "Grok Build",
         "model": "Grok 4.7",
         "org": "xAI",
@@ -126,7 +138,7 @@
         "cost_usd": 3070.82
       },
       {
-        "rank": 9,
+        "rank": 10,
         "agent": "mini-SWE-agent",
         "model": "Gemini 3.8 Flash",
         "org": "SWE-agent",
@@ -138,7 +150,7 @@
         "cost_usd": 1116.98
       },
       {
-        "rank": 10,
+        "rank": 11,
         "agent": "Claude Code",
         "model": "Opus 4.8",
         "org": "Anthropic",
@@ -150,7 +162,7 @@
         "cost_usd": 5837.72
       },
       {
-        "rank": 11,
+        "rank": 12,
         "agent": "Codex",
         "model": "GPT-5.6 Terra",
         "org": "OpenAI",
@@ -162,7 +174,7 @@
         "cost_usd": 1983.92
       },
       {
-        "rank": 12,
+        "rank": 13,
         "agent": "Claude Code",
         "model": "GLM 5.3",
         "org": "Anthropic",
@@ -174,7 +186,7 @@
         "cost_usd": 2733.16
       },
       {
-        "rank": 13,
+        "rank": 14,
         "agent": "Claude Code",
         "model": "Kimi K3",
         "org": "Anthropic",
@@ -186,7 +198,7 @@
         "cost_usd": 1523.8
       },
       {
-        "rank": 14,
+        "rank": 15,
         "agent": "Grok Build",
         "model": "Grok 4.6",
         "org": "xAI",
@@ -198,7 +210,7 @@
         "cost_usd": 3344.19
       },
       {
-        "rank": 15,
+        "rank": 16,
         "agent": "mini-SWE-agent",
         "model": "Gemini 3.7 Flash",
         "org": "SWE-agent",
@@ -210,7 +222,7 @@
         "cost_usd": 1296.59
       },
       {
-        "rank": 16,
+        "rank": 17,
         "agent": "Codex",
         "model": "DeepSeek V4 Pro",
         "org": "OpenAI",
@@ -222,7 +234,7 @@
         "cost_usd": 1120.15
       },
       {
-        "rank": 17,
+        "rank": 18,
         "agent": "Codex",
         "model": "GPT-5.6 Luna",
         "org": "OpenAI",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "arms": [
     {
       "agent": "mini-swe-agent2",
@@ -122,8 +122,8 @@
           "passed": 11
         },
         "life-sciences": {
-          "tasks": 16,
-          "passed": 7
+          "tasks": 18,
+          "passed": 9
         },
         "engineering-sciences": {
           "tasks": 6,
@@ -134,23 +134,20 @@
           "passed": 9
         },
         "earth-sciences": {
-          "tasks": 6,
-          "passed": 5
+          "tasks": 7,
+          "passed": 6
         }
       },
-      "passed": 34,
-      "tasks": 55,
+      "passed": 37,
+      "tasks": 58,
       "blind": {
         "tasks": 8,
         "passed": 5
       },
       "nonblind": {
-        "tasks": 47,
-        "passed": 29
-      },
-      "interim": true,
-      "evaluated": 55,
-      "task_total": 58
+        "tasks": 50,
+        "passed": 32
+      }
     },
     {
       "agent": "omicos",
@@ -158,8 +155,8 @@
       "source": "scienceinfra",
       "domains": {
         "physical-sciences": {
-          "tasks": 14,
-          "passed": 9
+          "tasks": 16,
+          "passed": 10
         },
         "life-sciences": {
           "tasks": 18,
@@ -170,27 +167,24 @@
           "passed": 2
         },
         "mathematical-sciences": {
-          "tasks": 10,
-          "passed": 7
+          "tasks": 11,
+          "passed": 8
         },
         "earth-sciences": {
           "tasks": 7,
           "passed": 4
         }
       },
-      "passed": 33,
-      "tasks": 55,
+      "passed": 35,
+      "tasks": 58,
       "blind": {
-        "tasks": 7,
-        "passed": 4
+        "tasks": 8,
+        "passed": 5
       },
       "nonblind": {
-        "tasks": 48,
-        "passed": 29
-      },
-      "interim": true,
-      "evaluated": 55,
-      "task_total": 58
+        "tasks": 50,
+        "passed": 30
+      }
     },
     {
       "agent": "omicos",

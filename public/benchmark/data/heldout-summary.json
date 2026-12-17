@@ -114,12 +114,52 @@
     },
     {
       "agent": "omicos",
+      "model": "gpt-6.1-sol",
+      "source": "scienceinfra",
+      "domains": {
+        "physical-sciences": {
+          "tasks": 16,
+          "passed": 11
+        },
+        "life-sciences": {
+          "tasks": 17,
+          "passed": 7
+        },
+        "engineering-sciences": {
+          "tasks": 6,
+          "passed": 2
+        },
+        "mathematical-sciences": {
+          "tasks": 11,
+          "passed": 9
+        },
+        "earth-sciences": {
+          "tasks": 7,
+          "passed": 5
+        }
+      },
+      "passed": 34,
+      "tasks": 57,
+      "blind": {
+        "tasks": 9,
+        "passed": 5
+      },
+      "nonblind": {
+        "tasks": 48,
+        "passed": 29
+      },
+      "interim": true,
+      "evaluated": 57,
+      "task_total": 60
+    },
+    {
+      "agent": "omicos",
       "model": "qwen4-max",
       "source": "scienceinfra",
       "domains": {
         "physical-sciences": {
-          "tasks": 2,
-          "passed": 2
+          "tasks": 14,
+          "passed": 9
         },
         "life-sciences": {
           "tasks": 19,
@@ -138,18 +178,18 @@
           "passed": 4
         }
       },
-      "passed": 26,
-      "tasks": 45,
+      "passed": 33,
+      "tasks": 57,
       "blind": {
-        "tasks": 3,
-        "passed": 1
+        "tasks": 8,
+        "passed": 4
       },
       "nonblind": {
-        "tasks": 42,
-        "passed": 25
+        "tasks": 49,
+        "passed": 29
       },
       "interim": true,
-      "evaluated": 45,
+      "evaluated": 57,
       "task_total": 60
     },
     {
@@ -183,43 +223,6 @@
       "blind": {
         "tasks": 9,
         "passed": 7
-      },
-      "nonblind": {
-        "tasks": 51,
-        "passed": 27
-      }
-    },
-    {
-      "agent": "omicos",
-      "model": "gpt-6.1-sol",
-      "source": "scienceinfra",
-      "domains": {
-        "physical-sciences": {
-          "tasks": 16,
-          "passed": 11
-        },
-        "life-sciences": {
-          "tasks": 19,
-          "passed": 5
-        },
-        "engineering-sciences": {
-          "tasks": 6,
-          "passed": 2
-        },
-        "mathematical-sciences": {
-          "tasks": 11,
-          "passed": 9
-        },
-        "earth-sciences": {
-          "tasks": 8,
-          "passed": 5
-        }
-      },
-      "passed": 32,
-      "tasks": 60,
-      "blind": {
-        "tasks": 9,
-        "passed": 5
       },
       "nonblind": {
         "tasks": 51,

@@ -4175,14 +4175,14 @@
           "reward": 1.0,
           "trials": [
             {
-              "tag": "sf3",
+              "tag": "r1",
               "pass": true,
               "passed": 1,
               "total": 1,
               "cost_usd": null
             },
             {
-              "tag": "r1",
+              "tag": "sg1",
               "pass": true,
               "passed": 1,
               "total": 1,
@@ -6864,9 +6864,9 @@
       "source": "scienceinfra",
       "snapshot": null,
       "local": true,
-      "accuracy": 72.6,
-      "tasks_passed": 53,
-      "tasks_evaluated": 73,
+      "accuracy": 69.4,
+      "tasks_passed": 59,
+      "tasks_evaluated": 85,
       "tasks_total": 91,
       "per_subdomain": {
         "biology": {
@@ -6890,19 +6890,19 @@
           "accuracy": 80.0
         },
         "astronomy": {
-          "passed": 4,
-          "evaluated": 4,
-          "accuracy": 100.0
+          "passed": 5,
+          "evaluated": 6,
+          "accuracy": 83.3
         },
         "materials-science": {
-          "passed": 3,
-          "evaluated": 3,
-          "accuracy": 100.0
+          "passed": 4,
+          "evaluated": 5,
+          "accuracy": 80.0
         },
         "physics": {
-          "passed": 1,
-          "evaluated": 4,
-          "accuracy": 25.0
+          "passed": 3,
+          "evaluated": 6,
+          "accuracy": 50.0
         },
         "chemistry": {
           "passed": 2,
@@ -6911,8 +6911,8 @@
         },
         "applied-mathematics": {
           "passed": 4,
-          "evaluated": 7,
-          "accuracy": 57.1
+          "evaluated": 8,
+          "accuracy": 50.0
         },
         "environmental-sciences": {
           "passed": 2,
@@ -6920,19 +6920,19 @@
           "accuracy": 100.0
         },
         "mechanical-engineering": {
-          "passed": 2,
-          "evaluated": 4,
+          "passed": 3,
+          "evaluated": 6,
           "accuracy": 50.0
         },
         "operations-research": {
           "passed": 3,
-          "evaluated": 4,
-          "accuracy": 75.0
+          "evaluated": 5,
+          "accuracy": 60.0
         },
         "geosciences": {
-          "passed": 1,
-          "evaluated": 4,
-          "accuracy": 25.0
+          "passed": 2,
+          "evaluated": 5,
+          "accuracy": 40.0
         },
         "statistics": {
           "passed": 3,
@@ -6941,8 +6941,8 @@
         },
         "atmospheric-sciences": {
           "passed": 2,
-          "evaluated": 2,
-          "accuracy": 100.0
+          "evaluated": 3,
+          "accuracy": 66.7
         },
         "ocean-sciences": {
           "passed": 1,
@@ -7581,10 +7581,36 @@
           "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "sifracture": {
-          "status": "not_run"
+          "status": "fail",
+          "passed": 6,
+          "total": 9,
+          "reward": 0.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": false,
+              "passed": 6,
+              "total": 9,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "spinglass": {
-          "status": "not_run"
+          "status": "pass",
+          "passed": 4,
+          "total": 4,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "stacking": {
           "status": "pass",
@@ -7603,16 +7629,68 @@
           "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "tess": {
-          "status": "not_run"
+          "status": "pass",
+          "passed": 5,
+          "total": 5,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "vstar": {
-          "status": "not_run"
+          "status": "fail",
+          "passed": 5,
+          "total": 6,
+          "reward": 0.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": false,
+              "passed": 5,
+              "total": 6,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "waveguide": {
-          "status": "not_run"
+          "status": "pass",
+          "passed": 8,
+          "total": 8,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": true,
+              "passed": 8,
+              "total": 8,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "xrdqpa": {
-          "status": "not_run"
+          "status": "pass",
+          "passed": 4,
+          "total": 4,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "amr": {
           "status": "pass",
@@ -7951,7 +8029,20 @@
           "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "nbbo": {
-          "status": "not_run"
+          "status": "fail",
+          "passed": 25,
+          "total": 26,
+          "reward": 0.0,
+          "trials": [
+            {
+              "tag": "r1",
+              "pass": false,
+              "passed": 25,
+              "total": 26,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "nfant": {
           "status": "pass",
@@ -8114,7 +8205,20 @@
           "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "sparse": {
-          "status": "not_run"
+          "status": "fail",
+          "passed": 4,
+          "total": 7,
+          "reward": 0.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": false,
+              "passed": 4,
+              "total": 7,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "sspd": {
           "status": "fail",
@@ -8133,7 +8237,20 @@
           "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "stereo": {
-          "status": "not_run"
+          "status": "pass",
+          "passed": 15,
+          "total": 15,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": true,
+              "passed": 15,
+              "total": 15,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "supraglacial": {
           "status": "fail",
@@ -8168,10 +8285,36 @@
           "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "tamp": {
-          "status": "not_run"
+          "status": "fail",
+          "passed": 2,
+          "total": 3,
+          "reward": 0.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": false,
+              "passed": 2,
+              "total": 3,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "traffic": {
-          "status": "not_run"
+          "status": "fail",
+          "passed": 6,
+          "total": 7,
+          "reward": 0.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": false,
+              "passed": 6,
+              "total": 7,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "uarch": {
           "status": "fail",
@@ -8190,7 +8333,20 @@
           "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "vbloc": {
-          "status": "not_run"
+          "status": "pass",
+          "passed": 10,
+          "total": 10,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "qt1",
+              "pass": true,
+              "passed": 10,
+              "total": 10,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "cambrian-projection": {
           "status": "not_run"
@@ -8208,8 +8364,8 @@
           "status": "not_run"
         }
       },
-      "trials_passed": 54,
-      "trials_total": 75,
+      "trials_passed": 60,
+      "trials_total": 87,
       "scoring": "completed",
       "caveat": "omicos + qwen4-max (interim): one run per task so far, seeds 2-3 not yet run; scored on completed runs only (tasks not yet run are neither passes nor failures). Libraries: the frozen snapshot also used for the held-out set. qwen4-max via Alibaba Cloud Model Studio, OpenAI-compatible Chat Completions, 1M-token context declared to omicos."
     },

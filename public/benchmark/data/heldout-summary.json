@@ -11,7 +11,7 @@
           "passed": 12
         },
         "life-sciences": {
-          "tasks": 19,
+          "tasks": 18,
           "passed": 9
         },
         "engineering-sciences": {
@@ -23,18 +23,18 @@
           "passed": 10
         },
         "earth-sciences": {
-          "tasks": 8,
+          "tasks": 7,
           "passed": 7
         }
       },
       "passed": 42,
-      "tasks": 60,
+      "tasks": 58,
       "blind": {
-        "tasks": 9,
+        "tasks": 8,
         "passed": 7
       },
       "nonblind": {
-        "tasks": 51,
+        "tasks": 50,
         "passed": 35
       }
     },
@@ -48,7 +48,7 @@
           "passed": 9
         },
         "life-sciences": {
-          "tasks": 19,
+          "tasks": 18,
           "passed": 11
         },
         "engineering-sciences": {
@@ -60,18 +60,18 @@
           "passed": 10
         },
         "earth-sciences": {
-          "tasks": 8,
+          "tasks": 7,
           "passed": 6
         }
       },
       "passed": 40,
-      "tasks": 60,
+      "tasks": 58,
       "blind": {
-        "tasks": 9,
+        "tasks": 8,
         "passed": 5
       },
       "nonblind": {
-        "tasks": 51,
+        "tasks": 50,
         "passed": 35
       }
     },
@@ -85,7 +85,7 @@
           "passed": 11
         },
         "life-sciences": {
-          "tasks": 19,
+          "tasks": 18,
           "passed": 9
         },
         "engineering-sciences": {
@@ -97,18 +97,18 @@
           "passed": 9
         },
         "earth-sciences": {
-          "tasks": 8,
+          "tasks": 7,
           "passed": 6
         }
       },
       "passed": 39,
-      "tasks": 60,
+      "tasks": 58,
       "blind": {
-        "tasks": 9,
+        "tasks": 8,
         "passed": 5
       },
       "nonblind": {
-        "tasks": 51,
+        "tasks": 50,
         "passed": 34
       }
     },
@@ -122,7 +122,7 @@
           "passed": 11
         },
         "life-sciences": {
-          "tasks": 17,
+          "tasks": 16,
           "passed": 7
         },
         "engineering-sciences": {
@@ -134,23 +134,23 @@
           "passed": 9
         },
         "earth-sciences": {
-          "tasks": 7,
+          "tasks": 6,
           "passed": 5
         }
       },
       "passed": 34,
-      "tasks": 57,
+      "tasks": 55,
       "blind": {
-        "tasks": 9,
+        "tasks": 8,
         "passed": 5
       },
       "nonblind": {
-        "tasks": 48,
+        "tasks": 47,
         "passed": 29
       },
       "interim": true,
-      "evaluated": 57,
-      "task_total": 60
+      "evaluated": 55,
+      "task_total": 58
     },
     {
       "agent": "omicos",
@@ -162,7 +162,7 @@
           "passed": 9
         },
         "life-sciences": {
-          "tasks": 19,
+          "tasks": 18,
           "passed": 11
         },
         "engineering-sciences": {
@@ -174,23 +174,23 @@
           "passed": 7
         },
         "earth-sciences": {
-          "tasks": 8,
+          "tasks": 7,
           "passed": 4
         }
       },
       "passed": 33,
-      "tasks": 57,
+      "tasks": 55,
       "blind": {
-        "tasks": 8,
+        "tasks": 7,
         "passed": 4
       },
       "nonblind": {
-        "tasks": 49,
+        "tasks": 48,
         "passed": 29
       },
       "interim": true,
-      "evaluated": 57,
-      "task_total": 60
+      "evaluated": 55,
+      "task_total": 58
     },
     {
       "agent": "omicos",
@@ -202,7 +202,7 @@
           "passed": 11
         },
         "life-sciences": {
-          "tasks": 19,
+          "tasks": 18,
           "passed": 8
         },
         "engineering-sciences": {
@@ -214,18 +214,18 @@
           "passed": 9
         },
         "earth-sciences": {
-          "tasks": 8,
+          "tasks": 7,
           "passed": 4
         }
       },
       "passed": 34,
-      "tasks": 60,
+      "tasks": 58,
       "blind": {
-        "tasks": 9,
+        "tasks": 8,
         "passed": 7
       },
       "nonblind": {
-        "tasks": 51,
+        "tasks": 50,
         "passed": 27
       }
     },
@@ -239,7 +239,7 @@
           "passed": 5
         },
         "life-sciences": {
-          "tasks": 19,
+          "tasks": 18,
           "passed": 9
         },
         "engineering-sciences": {
@@ -251,23 +251,23 @@
           "passed": 6
         },
         "earth-sciences": {
-          "tasks": 8,
+          "tasks": 7,
           "passed": 3
         }
       },
       "passed": 26,
-      "tasks": 60,
+      "tasks": 58,
       "blind": {
-        "tasks": 9,
+        "tasks": 8,
         "passed": 2
       },
       "nonblind": {
-        "tasks": 51,
+        "tasks": 50,
         "passed": 24
       }
     }
   ],
-  "footnote": "Held-out tasks are our own, built from openly licensed published data, each checking the same capability as one Terminal-Bench-Science task without reusing its data. Task names, data and graders are kept private so the set cannot be trained or tuned against; only aggregate scores are published. The set has 60 tasks; 9 are blind (built after the library snapshot was frozen, first run without any tuning), the rest are non-blind (they were used earlier to diagnose failures). Every arm ran the same tasks on the same frozen library snapshot; scores are one run per task (the task's first seed with a valid run), pass/fail at reward 1. Runs that ended in an infrastructure or provider error were re-run; graded runs were not. Rows marked interim have not finished their first run on every task and are scored on the tasks they have finished. mini-swe-agent2 is mini-swe-agent 2.2.4 with no omicos libraries. The three examples below are retired development sets (iterated on, so no longer blind) shown for illustration.",
+  "footnote": "Held-out tasks are our own, built from openly licensed published data, each checking the same capability as one Terminal-Bench-Science task without reusing its data. Task names, data and graders are kept private so the set cannot be trained or tuned against; only aggregate scores are published. The set has 58 tasks; 8 are blind (built after the library snapshot was frozen, first run without any tuning), the rest are non-blind (they were used earlier to diagnose failures). Every arm ran the same tasks on the same frozen library snapshot; scores are one run per task (the task's first seed with a valid run), pass/fail at reward 1. Runs that ended in an infrastructure or provider error were re-run; graded runs were not. 2 tasks were removed for every arm after a quality audit found their grader in conflict with their own instruction (judged on the task, not on any arm's result). Rows marked interim have not finished their first run on every task and are scored on the tasks they have finished. mini-swe-agent2 is mini-swe-agent 2.2.4 with no omicos libraries. The three examples below are retired development sets (iterated on, so no longer blind) shown for illustration.",
   "examples": [
     {
       "capability": "EHR data-entry error audit",

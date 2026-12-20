@@ -983,7 +983,7 @@ svg.pareto .pt .a{font-size:9.5px;fill:var(--fg-30)}
       const acc = tasks ? (100 * passed) / tasks : 0;
       return `<tr class="${(tasks ? '' : 'not-run') + (/^omicos$/i.test(a.agent) ? ' row-omicos' : '')}"><td class="rank">${i + 1}</td><td class="agent">${esc(a.agent)}</td><td>${esc(a.model)}</td>
         <td><div class="acc-bar-wrap"><span class="acc-bar"><i style="width:${acc}%"></i></span><span class="acc-num">${pct(acc)}</span></div></td>
-        <td class="num">${tasks ? ratio(passed, tasks) : '0/0'}</td><td class="sub">${tasks ? 'held-out · 1 run' + (a.interim ? ` · interim (${a.evaluated}/${a.task_total} run)` : '') + (dom === 'all' && a.blind && a.blind.tasks ? ` · blind ${a.blind.passed}/${a.blind.tasks}` : '') : 'not run · counted as 0'}</td><td>${sourceChip(a)}</td></tr>`;
+        <td class="num">${tasks ? ratio(passed, tasks) : '0/0'}</td><td class="sub">${tasks ? 'held-out · 1 run' + (a.interim ? ` · interim (${a.evaluated}/${a.task_total} run)` : '') + (dom === 'all' && a.blind && a.blind.tasks ? ` · blind ${a.blind.passed}/${a.blind.tasks}` : '') + (a.nonblind_only ? ' · non-blind (post-fix libraries)' : '') : 'not run · counted as 0'}</td><td>${sourceChip(a)}</td></tr>`;
     }).join('');
     const side = (t, h) => `
       <div class="ho-side"><p class="ho-label">${esc(h)}</p>

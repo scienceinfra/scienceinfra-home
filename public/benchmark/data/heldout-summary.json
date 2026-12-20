@@ -3,6 +3,47 @@
   "arms": [
     {
       "agent": "omicos",
+      "model": "gpt-6.3-astra",
+      "source": "scienceinfra",
+      "domains": {
+        "physical-sciences": {
+          "tasks": 16,
+          "passed": 13
+        },
+        "life-sciences": {
+          "tasks": 18,
+          "passed": 12
+        },
+        "engineering-sciences": {
+          "tasks": 6,
+          "passed": 3
+        },
+        "mathematical-sciences": {
+          "tasks": 10,
+          "passed": 10
+        },
+        "earth-sciences": {
+          "tasks": 7,
+          "passed": 6
+        }
+      },
+      "passed": 44,
+      "tasks": 57,
+      "blind": {
+        "tasks": 0,
+        "passed": 0
+      },
+      "nonblind": {
+        "tasks": 49,
+        "passed": 37
+      },
+      "nonblind_only": true,
+      "interim": true,
+      "evaluated": 57,
+      "task_total": 58
+    },
+    {
+      "agent": "omicos",
       "model": "gpt-6.2-astra",
       "source": "scienceinfra",
       "domains": {
@@ -261,7 +302,7 @@
       }
     }
   ],
-  "footnote": "Held-out tasks are our own, built from openly licensed published data, each checking the same capability as one Terminal-Bench-Science task without reusing its data. Task names, data and graders are kept private so the set cannot be trained or tuned against; only aggregate scores are published. The set has 58 tasks; 8 are blind (built after the library snapshot was frozen, first run without any tuning), the rest are non-blind (they were used earlier to diagnose failures). Every arm ran the same tasks on the same frozen library snapshot; scores are one run per task (the task's first seed with a valid run), pass/fail at reward 1. Runs that ended in an infrastructure or provider error were re-run; graded runs were not. 2 tasks were removed for every arm after a quality audit found their grader in conflict with their own instruction (judged on the task, not on any arm's result). For the omicos rows, tasks re-run after the library fixes of December 2026 are scored on that re-run (non-blind); the blind column always shows the original first runs. Rows marked interim have not finished their first run on every task and are scored on the tasks they have finished. mini-swe-agent2 is mini-swe-agent 2.2.4 with no omicos libraries. The three examples below are retired development sets (iterated on, so no longer blind) shown for illustration.",
+  "footnote": "Held-out tasks are our own, built from openly licensed published data, each checking the same capability as one Terminal-Bench-Science task without reusing its data. Task names, data and graders are kept private so the set cannot be trained or tuned against; only aggregate scores are published. The set has 58 tasks; 8 are blind (built after the library snapshot was frozen, first run without any tuning), the rest are non-blind (they were used earlier to diagnose failures). Every arm ran the same tasks on the same frozen library snapshot; scores are one run per task (the task's first seed with a valid run), pass/fail at reward 1. Runs that ended in an infrastructure or provider error were re-run; graded runs were not. 2 tasks were removed for every arm after a quality audit found their grader in conflict with their own instruction (judged on the task, not on any arm's result). For the omicos rows, tasks re-run after the library fixes of December 2026 are scored on that re-run (non-blind); the blind column always shows the original first runs. omicos + gpt-6.3-astra started after those fixes, so all of its held-out runs are non-blind. Rows marked interim have not finished their first run on every task and are scored on the tasks they have finished. mini-swe-agent2 is mini-swe-agent 2.2.4 with no omicos libraries. The three examples below are retired development sets (iterated on, so no longer blind) shown for illustration.",
   "examples": [
     {
       "capability": "EHR data-entry error audit",

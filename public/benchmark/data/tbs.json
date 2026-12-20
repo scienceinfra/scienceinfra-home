@@ -1073,32 +1073,30 @@
           "passed": 9,
           "total": 9,
           "reward": 1.0,
-          "cost_usd": 0.1001,
-          "cost_usd_no_cache": 1.6661,
-          "cache": "estimated",
           "trials": [
             {
-              "tag": "b8",
+              "tag": "pr1109a",
               "pass": true,
               "passed": 9,
               "total": 9,
-              "cost_usd": 0.1001
+              "cost_usd": null
             },
             {
-              "tag": "b9",
-              "pass": false,
-              "passed": 5,
+              "tag": "pr1109b",
+              "pass": true,
+              "passed": 9,
               "total": 9,
-              "cost_usd": 0.1045
+              "cost_usd": null
             },
             {
-              "tag": "b10",
-              "pass": false,
-              "passed": 5,
+              "tag": "pr1109c",
+              "pass": true,
+              "passed": 9,
               "total": 9,
-              "cost_usd": 0.2682
+              "cost_usd": null
             }
-          ]
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
         },
         "haplotype": {
           "status": "pass",
@@ -3238,7 +3236,7 @@
           "status": "not_run"
         }
       },
-      "trials_passed": 170,
+      "trials_passed": 172,
       "trials_total": 250
     },
     {
@@ -9569,6 +9567,573 @@
       },
       "trials_passed": 173,
       "trials_total": 258
+    },
+    {
+      "id": "omicos-astra63",
+      "agent": "omicos",
+      "model": "gpt-6.3-astra",
+      "source": "scienceinfra",
+      "snapshot": null,
+      "local": true,
+      "accuracy": 88.9,
+      "tasks_passed": 16,
+      "tasks_evaluated": 18,
+      "tasks_total": 91,
+      "per_subdomain": {
+        "biology": {
+          "passed": 3,
+          "evaluated": 4,
+          "accuracy": 75.0
+        },
+        "medicine": {
+          "passed": 4,
+          "evaluated": 4,
+          "accuracy": 100.0
+        },
+        "neuroscience": {
+          "passed": 2,
+          "evaluated": 2,
+          "accuracy": 100.0
+        },
+        "astronomy": {
+          "passed": 2,
+          "evaluated": 2,
+          "accuracy": 100.0
+        },
+        "applied-mathematics": {
+          "passed": 3,
+          "evaluated": 3,
+          "accuracy": 100.0
+        },
+        "environmental-sciences": {
+          "passed": 1,
+          "evaluated": 1,
+          "accuracy": 100.0
+        },
+        "mechanical-engineering": {
+          "passed": 1,
+          "evaluated": 1,
+          "accuracy": 100.0
+        },
+        "operations-research": {
+          "passed": 0,
+          "evaluated": 1,
+          "accuracy": 0.0
+        }
+      },
+      "per_task": {
+        "ambient": {
+          "status": "pass",
+          "passed": 16,
+          "total": 16,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 16,
+              "total": 16,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "animal-reid": {
+          "status": "not_run"
+        },
+        "ankle": {
+          "status": "pass",
+          "passed": 5,
+          "total": 5,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "betalactam": {
+          "status": "fail",
+          "passed": 0,
+          "total": 1,
+          "reward": 0.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": false,
+              "passed": 0,
+              "total": 1,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "cilia": {
+          "status": "pass",
+          "passed": 9,
+          "total": 9,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 9,
+              "total": 9,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "clinical": {
+          "status": "pass",
+          "passed": 4,
+          "total": 4,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 4,
+              "total": 4,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "dapi-he": {
+          "status": "pass",
+          "passed": 5,
+          "total": 5,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "diag-chipseq": {
+          "status": "pass",
+          "passed": 5,
+          "total": 5,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "eeg": {
+          "status": "pass",
+          "passed": 43,
+          "total": 43,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 43,
+              "total": 43,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "ehr": {
+          "status": "pass",
+          "passed": 5,
+          "total": 5,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 5,
+              "total": 5,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "foraging": {
+          "status": "pass",
+          "passed": 7,
+          "total": 7,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 7,
+              "total": 7,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "genomic-model-ranking": {
+          "status": "not_run"
+        },
+        "gramcall": {
+          "status": "not_run"
+        },
+        "haplotype": {
+          "status": "not_run"
+        },
+        "lineage": {
+          "status": "not_run"
+        },
+        "longclin": {
+          "status": "not_run"
+        },
+        "mdd": {
+          "status": "not_run"
+        },
+        "mri": {
+          "status": "not_run"
+        },
+        "nis3d": {
+          "status": "not_run"
+        },
+        "ont-tn-qc": {
+          "status": "not_run"
+        },
+        "plantdist": {
+          "status": "not_run"
+        },
+        "protein-al": {
+          "status": "not_run"
+        },
+        "qsm": {
+          "status": "not_run"
+        },
+        "spatial": {
+          "status": "not_run"
+        },
+        "tumor": {
+          "status": "not_run"
+        },
+        "3x2pt": {
+          "status": "pass",
+          "passed": 9,
+          "total": 9,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 9,
+              "total": 9,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "cmbx": {
+          "status": "pass",
+          "passed": 105,
+          "total": 105,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 105,
+              "total": 105,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "exafs": {
+          "status": "not_run"
+        },
+        "fastsim": {
+          "status": "not_run"
+        },
+        "litho": {
+          "status": "not_run"
+        },
+        "meep": {
+          "status": "not_run"
+        },
+        "nanoindent": {
+          "status": "not_run"
+        },
+        "neo": {
+          "status": "not_run"
+        },
+        "nqs": {
+          "status": "not_run"
+        },
+        "pde-disc": {
+          "status": "not_run"
+        },
+        "pharmacophore": {
+          "status": "not_run"
+        },
+        "rdkitic": {
+          "status": "not_run"
+        },
+        "rvast": {
+          "status": "not_run"
+        },
+        "sifracture": {
+          "status": "not_run"
+        },
+        "spinglass": {
+          "status": "not_run"
+        },
+        "stacking": {
+          "status": "not_run"
+        },
+        "tess": {
+          "status": "not_run"
+        },
+        "vstar": {
+          "status": "not_run"
+        },
+        "waveguide": {
+          "status": "not_run"
+        },
+        "xrdqpa": {
+          "status": "not_run"
+        },
+        "amr": {
+          "status": "pass",
+          "passed": 15,
+          "total": 16,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 15,
+              "total": 16,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "aquifer": {
+          "status": "pass",
+          "passed": 10,
+          "total": 10,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 10,
+              "total": 10,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "bfloc": {
+          "status": "pass",
+          "passed": 13,
+          "total": 13,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 13,
+              "total": 13,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "bie": {
+          "status": "pass",
+          "passed": 6,
+          "total": 6,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 6,
+              "total": 6,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "csr": {
+          "status": "not_run"
+        },
+        "dna": {
+          "status": "pass",
+          "passed": 6,
+          "total": 6,
+          "reward": 1.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": true,
+              "passed": 6,
+              "total": 6,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "duan": {
+          "status": "not_run"
+        },
+        "energy": {
+          "status": "fail",
+          "passed": 3,
+          "total": 4,
+          "reward": 0.0,
+          "trials": [
+            {
+              "tag": "a1",
+              "pass": false,
+              "passed": 3,
+              "total": 4,
+              "cost_usd": null
+            }
+          ],
+          "trials_source": "latest 3 valid runs (older trials, then omicos exec runs in completion order)"
+        },
+        "gwloc": {
+          "status": "not_run"
+        },
+        "hbv": {
+          "status": "not_run"
+        },
+        "hdmed": {
+          "status": "not_run"
+        },
+        "inelastic": {
+          "status": "not_run"
+        },
+        "iod": {
+          "status": "not_run"
+        },
+        "itide": {
+          "status": "not_run"
+        },
+        "koopman": {
+          "status": "not_run"
+        },
+        "landsat": {
+          "status": "not_run"
+        },
+        "lcs": {
+          "status": "not_run"
+        },
+        "ldc": {
+          "status": "not_run"
+        },
+        "mendota": {
+          "status": "not_run"
+        },
+        "mwtomo": {
+          "status": "not_run"
+        },
+        "navcal": {
+          "status": "not_run"
+        },
+        "nbbo": {
+          "status": "not_run"
+        },
+        "nfant": {
+          "status": "not_run"
+        },
+        "odelaw": {
+          "status": "not_run"
+        },
+        "onsager": {
+          "status": "not_run"
+        },
+        "pinch": {
+          "status": "not_run"
+        },
+        "radar": {
+          "status": "not_run"
+        },
+        "rbc": {
+          "status": "not_run"
+        },
+        "reactor": {
+          "status": "not_run"
+        },
+        "remap": {
+          "status": "not_run"
+        },
+        "rsoma": {
+          "status": "not_run"
+        },
+        "sae": {
+          "status": "not_run"
+        },
+        "sparse": {
+          "status": "not_run"
+        },
+        "sspd": {
+          "status": "not_run"
+        },
+        "stereo": {
+          "status": "not_run"
+        },
+        "supraglacial": {
+          "status": "not_run"
+        },
+        "symreg": {
+          "status": "not_run"
+        },
+        "tamp": {
+          "status": "not_run"
+        },
+        "traffic": {
+          "status": "not_run"
+        },
+        "uarch": {
+          "status": "not_run"
+        },
+        "vbloc": {
+          "status": "not_run"
+        },
+        "cambrian-projection": {
+          "status": "not_run"
+        },
+        "finite-free-stam": {
+          "status": "not_run"
+        },
+        "gen-turan-paths": {
+          "status": "not_run"
+        },
+        "quantum-recovery": {
+          "status": "not_run"
+        },
+        "regularized-game-proof": {
+          "status": "not_run"
+        }
+      },
+      "trials_passed": 16,
+      "trials_total": 18,
+      "scoring": "completed",
+      "caveat": "omicos + gpt-6.3-astra (interim): one run per task, started 2026-12-20 on the libraries as fixed in December 2026; scored on completed runs only."
     },
     {
       "id": "codex-sol",

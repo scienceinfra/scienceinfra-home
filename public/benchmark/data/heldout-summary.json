@@ -188,7 +188,7 @@
     },
     {
       "agent": "omicos",
-      "model": "ds4-flash",
+      "model": "ds4-flash (V4.1 Flash 1017)",
       "source": "scienceinfra",
       "domains": {
         "physical-sciences": {
@@ -225,7 +225,7 @@
     },
     {
       "agent": "mini-swe-agent2",
-      "model": "ds4-flash",
+      "model": "ds4-flash (V4.1 Flash 1017)",
       "source": "scienceinfra",
       "domains": {
         "physical-sciences": {

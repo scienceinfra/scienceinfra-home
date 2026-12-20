@@ -589,7 +589,7 @@
     {
       "id": "omicos-dsflash",
       "agent": "omicos",
-      "model": "ds4-flash",
+      "model": "ds4-flash (V4.1 Flash 1017)",
       "source": "scienceinfra",
       "snapshot": null,
       "local": true,
@@ -6024,7 +6024,7 @@
     {
       "id": "msa-dsflash",
       "agent": "mini-swe-agent2",
-      "model": "ds4-flash",
+      "model": "ds4-flash (V4.1 Flash 1017)",
       "source": "scienceinfra",
       "snapshot": null,
       "local": true,

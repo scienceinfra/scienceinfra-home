@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-08",
-  "footnote": "Public numbers are not strictly comparable to the ScienceInfra runs above: the official leaderboard averages 3 trials per task; vals.ai uses 1 run on the 70-task v0.1 release, which has 19 life-science tasks versus our 25; snorkel.ai republishes the official leaderboard's numbers rather than running its own evaluation.",
+  "fetched_at": "2026-12-20",
+  "footnote": "Public numbers are not strictly comparable to the ScienceInfra runs above: the official leaderboard averages 3 trials per task; vals.ai uses 1 run on the 70-task v0.1 release, which has 19 life-science tasks versus our 25; snorkel.ai republishes the official leaderboard's numbers rather than running its own evaluation. Artificial Analysis rows are independent mini-SWE-agent records (xhigh, 70 tasks, 3 repeats) for the models we also run under omicos; our ds4-flash arms use DeepSeek V4.1 Flash 1017.",
   "sources": [
     {
       "id": "official",
@@ -17,6 +17,14 @@
       "method": "transcribed (no public JSON API found)",
       "trials": "pass@1, 1 run per model",
       "task_version": "70-task v0.1 (19 life-science tasks)"
+    },
+    {
+      "id": "aa",
+      "label": "Artificial Analysis (independent)",
+      "url": "https://llmleaderboard.com/benchmarks/terminal-bench-science",
+      "method": "transcribed from llmleaderboard.com (Artificial Analysis xhigh records), 2026-12-20",
+      "trials": "pass@1 averaged over 3 repeats",
+      "task_version": "70-task v0.1"
     },
     {
       "id": "snorkel",
@@ -336,6 +344,20 @@
         "overall_accuracy": 30.0,
         "life_accuracy": null,
         "cost_usd_per_test": 5.82
+      }
+    ],
+    "aa": [
+      {
+        "agent": "mini-SWE-agent",
+        "model": "Qwen4-Max",
+        "org": "Alibaba",
+        "overall_accuracy": 23.333
+      },
+      {
+        "agent": "mini-SWE-agent",
+        "model": "DeepSeek V4.1 Flash 1017",
+        "org": "DeepSeek",
+        "overall_accuracy": 12.857
       }
     ]
   }

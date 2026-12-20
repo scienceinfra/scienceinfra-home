@@ -719,6 +719,12 @@ svg.pareto .pt .a{font-size:9.5px;fill:var(--fg-30)}
         runsStr: ratio(Math.round((r.overall_accuracy * 70) / 100), 70),
         sourceHtml: chip('vals'), taskSet: 'v0.1 · 70 tasks · 1 run', cost: r.cost_usd_per_test,
       });
+      // Independent mini-SWE-agent records (Artificial Analysis): one overall number per model.
+      if (dom === 'all' && src.aa) for (const r of pub.rows.aa || []) rows.push({
+        agent: r.agent, model: r.model, acc: r.overall_accuracy, tasksStr: ratio(Math.round((r.overall_accuracy * 210) / 100), 210), run: true, kind: 'aa',
+        runsStr: ratio(Math.round((r.overall_accuracy * 210) / 100), 210),
+        sourceHtml: chip('aa'), taskSet: 'v0.1 · 70 tasks · 3 repeats', cost: null,
+      });
     }
     rows.sort((a, b) => (b.acc - a.acc) || (b.run - a.run) || ((a.cost ?? Infinity) - (b.cost ?? Infinity)));
     rows.forEach((r, i) => (r.rank = i + 1));
